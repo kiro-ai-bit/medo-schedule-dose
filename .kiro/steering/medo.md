@@ -13,7 +13,7 @@ Kiroween 2026 (Costume Contest) — medicine-reminder PWA, "Monster Defense" the
 ## Architecture
 - 6 Fastify+TS+Drizzle microservices (identity, care, medicine, schedule-dose,
   notification, gamification) + Next.js 15 PWA frontend.
-- Self-hosted Postgres (one container, 6 logical DBs) on AWS EC2 t3.micro + Caddy.
+- Self-hosted Postgres (one container, 6 logical DBs) on AWS EC2 t3.small + Caddy.
 - Cloudflare R2 medicine photos; Vercel frontend; Postgres-outbox domain events;
   Dexie offline-first PWA.
 - Domains: app.simmaps.com (Vercel), api.simmaps.com (EC2), photos.simmaps.com (R2).
